@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="asets/css/my style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Registration</h2>
+        <p>Please fill in your details below</p>
+
+        <form>
+            <div class="form-group">
+                <label for="">Full names</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+                <label for="">Email</label>
+                <input type="email" placeholder="Enter Email" required>
+            </div>
+            <div class="form-group">
+                <label for="">Phone number</label>
+                <input type="text" placeholder="Enter Phone number" required>
+            </div>
+            <div class="form-group">
+                <label for="">Date of Birth</label>
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <label for="">Male</label>
+                <input type="radio" required name="Gender">
+                <label for="">Female</label>
+                <input type="radio" required name="Gender">
+                <label for="">Other</label>
+                <input type="radio" required name="Gender">
+            </div>
+            <div class="form-group">
+                <label for="">Courses</label>
+                <select required>
+                    <option value=">--select Courses-->"></option>
+                    <option>AI genereting</option>
+                    <option>Web development</option>
+                    <option>Cyber-security</option>
+                    <option>DataScience</option>
+                    <option>ReactJs</option>
+                </select>
+            </div>
+            <button class="btn">Register Student</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+.fruits{
+    background-color: chocolate;
+    border: 2px solid black;
+    border-width: 3px;
+    border-left-style: dotted solid double;
+    padding: 10px;
+    margin: 12px;
+    text-align: center;
+    color: cornsilk;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.car{
+    background-color: blue;
+    border: darkgoldenrod dotted;
+    border-width: 5px;
+    padding: 10px;
+    margin: 15px;
+    text-align: right;
+    color: khaki;
+    font-size: 25px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    marker: url();
+}
+#comp{
+    background-color: rgb(148, 117, 105);
+    font-size: 15px;
+    font-style: italic;
+    border: 2px solid gray;
+    padding: 15px;
+    
+}
